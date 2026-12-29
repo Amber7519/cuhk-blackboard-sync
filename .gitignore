@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+runtime/
+work/
+outputs/
+.env*
+*.log
+*.sqlite*
+*.db
+EdgeProfile/
+User Data/
+.auth/
+*storage_state*
+*cookies*
+Downloads/
+CUHK/
+*.zip
+*.part
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
